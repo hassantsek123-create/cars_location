@@ -1,0 +1,24 @@
+{
+  "total_records": 10,
+  "total_columns": 8,
+  "columns": [
+    "OrderID",
+    "Product",
+    "Category",
+    "Price",
+    "Quantity",
+    "Date",
+    "Customer_Age",
+    "Country"
+  ],
+  "data_types": {
+    "OrderID": "int64",
+    "Product": "object",
+    "Category": "object",
+    "Price": "float64",
+    "Quantity": "int64",
+    "Date": "object",
+    "Customer_Age": "int64",
+    "Country": "object"
+  }
+}

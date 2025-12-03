@@ -1,0 +1,90 @@
+{
+  "data_quality": {
+    "missing_values": 0,
+    "duplicates": 0,
+    "total_records": 10
+  },
+  "revenue_metrics": {
+    "total_revenue": 719.2700000000001,
+    "average_order_value": 71.927,
+    "total_orders": 10
+  },
+  "category_analysis": {
+    "most_sold_category": "Electronics",
+    "category_breakdown": {
+      "Total_Revenue": {
+        "Electronics": 389.87,
+        "Fashion": 268.43,
+        "Accessories": 60.97
+      },
+      "Total_Quantity": {
+        "Electronics": 6,
+        "Fashion": 10,
+        "Accessories": 3
+      },
+      "Order_Count": {
+        "Electronics": 4,
+        "Fashion": 4,
+        "Accessories": 2
+      }
+    }
+  },
+  "product_analysis": {
+    "best_selling_product": "Shoes",
+    "product_breakdown": {
+      "Total_Revenue": {
+        "Shoes": 178.5,
+        "Monitor": 159.99,
+        "Headphones": 99.98,
+        "Keyboard": 79.9,
+        "Mouse": 50.0,
+        "Jeans": 39.99,
+        "Laptop Stand": 34.99,
+        "Socks": 29.95,
+        "Phone Case": 25.98,
+        "T-Shirt": 19.99
+      },
+      "Quantity": {
+        "Shoes": 3,
+        "Monitor": 1,
+        "Headphones": 2,
+        "Keyboard": 1,
+        "Mouse": 2,
+        "Jeans": 1,
+        "Laptop Stand": 1,
+        "Socks": 5,
+        "Phone Case": 2,
+        "T-Shirt": 1
+      }
+    }
+  },
+  "customer_analysis": {
+    "average_age": 29.0,
+    "median_age": 28.5,
+    "age_range": [
+      19,
+      41
+    ]
+  },
+  "country_analysis": {
+    "Total_Revenue": {
+      "Morocco": 368.41,
+      "Germany": 159.99,
+      "France": 105.88,
+      "Italy": 50.0,
+      "Spain": 34.99
+    },
+    "Order_Count": {
+      "Morocco": 5,
+      "Germany": 1,
+      "France": 2,
+      "Italy": 1,
+      "Spain": 1
+    }
+  },
+  "unusual_findings": {
+    "highest_price_product": "Monitor ($159.99)",
+    "lowest_price_product": "Socks ($5.99)",
+    "highest_quantity_order": "Socks (5 units)"
+  }
+}
